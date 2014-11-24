@@ -14,6 +14,7 @@ Signal-analysis plotters
 
 The signal-analysis family of plotters can be used to visualize streaming sample data,
 and discrete packets of sample data.
+The axis and titles for all plotters can be hidden to make a really sleek and slimmed down visualization.
 
 .. image:: http://www.joshknows.com/images/cache/a88960627c977ee93b544b8e8f24c438.png
 
@@ -22,8 +23,13 @@ Waveform plotter widget
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The waveform plotter is a multi-channel time-domain display widget.
-The individual channels can be heterogeneous in-terms of data type.
-The data type is automatically inferred from the stream.
+
+**Features:**
+
+* Automatically inferred data type from stream
+* Supports heterogeneous stream data types
+* Displays stream labels as markers on the graph
+* Supports zooming
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/wavemon.png
 
@@ -32,9 +38,14 @@ Periodogram plotter widget
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The periodogram plotter is a multi-channel frequency-domain display widget.
-The individual channels can be heterogeneous in-terms of data type.
-The data type is automatically inferred from the stream.
-This plotter emits a frequency select signal when a frequency is double-clicked.
+
+**Features:**
+
+* Automatically inferred data type from stream
+* Supports heterogeneous stream data types
+* Emits a frequency select signal when a frequency is double-clicked
+* Supports bin averaging, and minimum and maximum hold channels
+* Supports zooming
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/periodogram.png
 
@@ -43,8 +54,12 @@ Spectrogram plotter widget
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The spectrogram plotter is a single-channel frequency-domain display widget.
-The data type is automatically inferred from the stream.
-This plotter emits a frequency select signal when a frequency is double-clicked.
+
+**Features:**
+
+* Automatically inferred data type from stream
+* Emits a frequency select signal when a frequency is double-clicked
+* Supports zooming
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/spectrogram.png
 
@@ -53,7 +68,11 @@ Constellation plotter widget
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The spectrogram plotter is a single-channel IQ plotter for complex data.
-The data type is automatically inferred from the stream.
+
+**Features:**
+
+* Automatically inferred data type from stream
+* Supports zooming
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/constellation.png
 
@@ -79,7 +98,19 @@ Numeric entry widget
 The numeric entry widget is a combined slider and text box widget.
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Radio box/drop down widget
+Radio box widget
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The widgets allow selection from set of options.
+The widgets allow selection from set of options using radio buttons.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Drop down widget
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The widgets allow selection from set of options using a drop down (or combo box).
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Text display
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Displays strings and numbers passed from a signal port.
