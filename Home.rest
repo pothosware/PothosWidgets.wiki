@@ -97,11 +97,23 @@ Numeric entry widget
 
 The numeric entry widget is a combined slider and text box widget.
 
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/numericentry.png
+
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Radio box widget
+Slider widget
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The slider widget is a linear slider to control floating point values.
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/slider.png
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Radio group widget
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The widgets allow selection from set of options using radio buttons.
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/radiogroup.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Drop down widget
@@ -109,8 +121,12 @@ Drop down widget
 
 The widgets allow selection from set of options using a drop down (or combo box).
 
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/dropdown.png
+
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Text display
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Displays strings and numbers passed from a signal port.
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/textdisplay.png
