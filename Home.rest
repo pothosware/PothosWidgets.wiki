@@ -8,9 +8,6 @@ The pothos-widgets package contains a family of blocks that have graphical widge
 Widget-aware blocks can be tied into the topology like any other block,
 but also have a associated widget that can be displayed and manipulated within the Pothos GUI.
 
-* Browse the code: https://github.com/pothosware/pothos-widgets
-* Open issues: https://github.com/pothosware/pothos-widgets/issues
-
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Signal-analysis plotters
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
