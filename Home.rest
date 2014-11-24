@@ -10,15 +10,43 @@ but also have a associated widget that can be displayed and manipulated within t
 * Open issues: https://github.com/pothosware/pothos-widgets/issues
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Basic signal-analysis plotters
+Signal-analysis plotters
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. image:: http://www.joshknows.com/images/cache/a88960627c977ee93b544b8e8f24c438.png
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Waveform plotter widget
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/wavemon.png
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Periodogram plotter widget
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/periodogram.png
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Spectrogram plotter widget
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/spectrogram.png
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Constellation plotter widget
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/constellation.png
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Basic control widgets
+Misc control widgets
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. image:: http://www.joshknows.com/images/cache/2a6848a109c3b9e43bc2cc25b78d71a0.png
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Planar select widget
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/planarselect.png
