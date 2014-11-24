@@ -19,7 +19,7 @@ The axis and titles for all plotters can be hidden to make a really sleek and sl
 .. image:: http://www.joshknows.com/images/cache/a88960627c977ee93b544b8e8f24c438.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Waveform plotter widget
+Waveform plotter
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The waveform plotter is a multi-channel time-domain display widget.
@@ -34,7 +34,7 @@ The waveform plotter is a multi-channel time-domain display widget.
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/wavemon.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Periodogram plotter widget
+Periodogram plotter
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The periodogram plotter is a multi-channel frequency-domain display widget.
@@ -50,7 +50,7 @@ The periodogram plotter is a multi-channel frequency-domain display widget.
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/periodogram.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Spectrogram plotter widget
+Spectrogram plotter
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The spectrogram plotter is a single-channel frequency-domain display widget.
@@ -64,7 +64,7 @@ The spectrogram plotter is a single-channel frequency-domain display widget.
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/spectrogram.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Constellation plotter widget
+Constellation plotter
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The spectrogram plotter is a single-channel IQ plotter for complex data.
@@ -83,7 +83,7 @@ Misc control widgets
 .. image:: http://www.joshknows.com/images/cache/2a6848a109c3b9e43bc2cc25b78d71a0.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Planar select widget
+Planar selection
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The planar select widget allows a user to select a point in a 2D space.
@@ -92,7 +92,7 @@ An example use cause is visually adjusting a complex calibration value.
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/planarselect.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Numeric entry widget
+Numeric entry
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The numeric entry widget is a combined slider and text box widget.
@@ -100,7 +100,7 @@ The numeric entry widget is a combined slider and text box widget.
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/numericentry.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Slider widget
+Linear slider
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The slider widget is a linear slider to control floating point values.
@@ -108,7 +108,7 @@ The slider widget is a linear slider to control floating point values.
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/slider.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Radio group widget
+Radio group
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The widgets allow selection from set of options using radio buttons.
@@ -116,7 +116,7 @@ The widgets allow selection from set of options using radio buttons.
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/radiogroup.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Drop down widget
+Drop down
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The widgets allow selection from set of options using a drop down (or combo box).
