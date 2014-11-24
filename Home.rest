@@ -16,8 +16,6 @@ The signal-analysis family of plotters can be used to visualize streaming sample
 and discrete packets of sample data.
 The axis and titles for all plotters can be hidden to make a really sleek and slimmed down visualization.
 
-.. image:: http://www.joshknows.com/images/cache/a88960627c977ee93b544b8e8f24c438.png
-
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Waveform plotter
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -80,7 +78,9 @@ The spectrogram plotter is a single-channel IQ plotter for complex data.
 Misc control widgets
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. image:: http://www.joshknows.com/images/cache/2a6848a109c3b9e43bc2cc25b78d71a0.png
+The control widgets are used for attaching simple GUI controls,
+and status monitors to the signals and slots system
+for live control and feedback display.
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Planar selection
