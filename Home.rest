@@ -25,7 +25,7 @@ The waveform plotter is a multi-channel time-domain display widget.
 **Features:**
 
 * Automatically inferred data type from stream
-* Supports heterogeneous stream data types
+* Supports multi-channel heterogeneous stream data types
 * Displays stream labels as markers on the graph
 * Supports zooming
 
@@ -40,7 +40,7 @@ The periodogram plotter is a multi-channel frequency-domain display widget.
 **Features:**
 
 * Automatically inferred data type from stream
-* Supports heterogeneous stream data types
+* Supports multi-channel heterogeneous stream data types
 * Emits a frequency select signal when a frequency is double-clicked
 * Supports bin averaging, and minimum and maximum hold channels
 * Supports zooming
