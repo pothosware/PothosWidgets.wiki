@@ -2,6 +2,8 @@
 Control and display widgets
 ==================================================
 
+.. contents:: Widgets table of contents
+
 The pothos-widgets package contains a family of blocks that have graphical widget representations.
 Widget-aware blocks can be tied into the topology like any other block,
 but also have a associated widget that can be displayed and manipulated within the Pothos GUI.
@@ -13,11 +15,18 @@ but also have a associated widget that can be displayed and manipulated within t
 Signal-analysis plotters
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+The signal-analysis family of plotters can be used to visualize streaming sample data,
+and discrete packets of sample data.
+
 .. image:: http://www.joshknows.com/images/cache/a88960627c977ee93b544b8e8f24c438.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Waveform plotter widget
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The waveform plotter is a multi-channel time-domain display widget.
+The individual channels can be heterogeneous in-terms of data type.
+The data type is automatically inferred from the stream.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/wavemon.png
 
@@ -25,17 +34,29 @@ Waveform plotter widget
 Periodogram plotter widget
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+The periodogram plotter is a multi-channel frequency-domain display widget.
+The individual channels can be heterogeneous in-terms of data type.
+The data type is automatically inferred from the stream.
+This plotter emits a frequency select signal when a frequency is double-clicked.
+
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/periodogram.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Spectrogram plotter widget
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+The spectrogram plotter is a single-channel frequency-domain display widget.
+The data type is automatically inferred from the stream.
+This plotter emits a frequency select signal when a frequency is double-clicked.
+
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/spectrogram.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Constellation plotter widget
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The spectrogram plotter is a single-channel IQ plotter for complex data.
+The data type is automatically inferred from the stream.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/constellation.png
 
@@ -49,4 +70,19 @@ Misc control widgets
 Planar select widget
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+The planar select widget allows a user to select a point in a 2D space.
+An example use cause is visually adjusting a complex calibration value. 
+
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/planarselect.png
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Numeric entry widget
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The numeric entry widget is a combined slider and text box widget.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Radio box/drop down widget
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The widgets allow selection from set of options.
