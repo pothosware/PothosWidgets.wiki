@@ -130,3 +130,11 @@ Text display
 Displays strings and numbers passed from a signal port.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/textdisplay.png
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Chat box
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Instant message like interface for demonstrating messaging.
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/chatbox.png
