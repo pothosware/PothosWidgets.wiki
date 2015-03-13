@@ -74,6 +74,21 @@ The spectrogram plotter is a single-channel IQ plotter for complex data.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/constellation.png
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Logic analyzer
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The logic analyzer displays discrete values for multiple streams.
+Its useful for debugging symbols, mappers, slicers, and other digital type blocks.
+
+**Features:**
+
+* Automatically inferred data type from stream
+* Supports multi-channel heterogeneous stream data types
+* Displays stream labels with the associated element
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/logicanalyzer.png
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Misc control widgets
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
