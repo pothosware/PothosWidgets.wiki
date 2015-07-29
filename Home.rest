@@ -1,12 +1,15 @@
 ==================================================
-Control and display widgets
+Pothos Widgets Toolkit
 ==================================================
 
-.. contents:: Widgets table of contents
-
-The pothos-widgets package contains a family of blocks that have graphical widget representations.
+The Pothos widgets toolkit is a component of the `Pothos data-flow framework`_.
+The toolkit contains a family of blocks that have graphical widget representations.
 Widget-aware blocks can be tied into the topology like any other block,
 but also have a associated widget that can be displayed and manipulated within the Pothos GUI.
+
+.. _`Pothos data-flow framework`: https://github.com/pothosware/pothos/wiki
+
+.. contents:: Widgets table of contents
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Signal-analysis plotters
