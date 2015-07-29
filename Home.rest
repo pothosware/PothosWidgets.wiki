@@ -5,9 +5,10 @@ Pothos Widgets Toolkit
 The Pothos widgets toolkit is a component of the `Pothos data-flow framework`_.
 The toolkit contains a family of blocks that have graphical widget representations.
 Widget-aware blocks can be tied into the topology like any other block,
-but also have a associated widget that can be displayed and manipulated within the Pothos GUI.
+but also have a associated widget that can be displayed and manipulated within the `Pothos GUI`_.
 
 .. _`Pothos data-flow framework`: https://github.com/pothosware/pothos/wiki
+.. _`Pothos GUI`: https://github.com/pothosware/pothos-gui/wiki
 
 .. contents:: Widgets table of contents
 
