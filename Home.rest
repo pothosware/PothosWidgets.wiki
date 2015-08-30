@@ -3,103 +3,15 @@ Pothos Widgets Toolkit
 ==================================================
 
 The Pothos widgets toolkit is a component of the `Pothos data-flow framework`_.
-The toolkit contains a family of blocks that have graphical widget representations.
-Widget-aware blocks can be tied into the topology like any other block,
+The toolkit contains a family of blocks that implement graphical control widgets,
+providing simple GUI controls, and status monitors for live control and feedback.
+Widget blocks tie into the topology though the signals and slots system,
 but also have a associated widget that can be displayed and manipulated within the `Pothos GUI`_.
 
 .. _`Pothos data-flow framework`: https://github.com/pothosware/pothos/wiki
 .. _`Pothos GUI`: https://github.com/pothosware/pothos-gui/wiki
 
 .. contents:: Widgets table of contents
-
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Signal-analysis plotters
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-The signal-analysis family of plotters can be used to visualize streaming sample data,
-and discrete packets of sample data.
-The axis and titles for all plotters can be hidden to make a really sleek and slimmed down visualization.
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Waveform plotter
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-The waveform plotter is a multi-channel time-domain display widget.
-
-**Features:**
-
-* Automatically inferred data type from stream
-* Supports multi-channel heterogeneous stream data types
-* Displays stream labels as markers on the graph
-* Supports zooming
-
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/wavemon.png
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Periodogram plotter
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-The periodogram plotter is a multi-channel frequency-domain display widget.
-
-**Features:**
-
-* Automatically inferred data type from stream
-* Supports multi-channel heterogeneous stream data types
-* Emits a frequency select signal when a frequency is double-clicked
-* Supports bin averaging, and minimum and maximum hold channels
-* Supports zooming
-
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/periodogram.png
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Spectrogram plotter
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-The spectrogram plotter is a single-channel frequency-domain display widget.
-
-**Features:**
-
-* Automatically inferred data type from stream
-* Emits a frequency select signal when a frequency is double-clicked
-* Supports zooming
-
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/spectrogram.png
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Constellation plotter
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-The spectrogram plotter is a single-channel IQ plotter for complex data.
-
-**Features:**
-
-* Automatically inferred data type from stream
-* Supports zooming
-
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/constellation.png
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Logic analyzer
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-The logic analyzer displays discrete values for multiple streams.
-Its useful for debugging symbols, mappers, slicers, and other digital type blocks.
-
-**Features:**
-
-* Automatically inferred data type from stream
-* Supports multi-channel heterogeneous stream data types
-* Displays stream labels with the associated element
-
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/logicanalyzer.png
-
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Misc control widgets
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-The control widgets are used for attaching simple GUI controls,
-and status monitors to the signals and slots system
-for live control and feedback display.
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Planar selection
