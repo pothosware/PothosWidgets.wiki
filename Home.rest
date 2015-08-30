@@ -8,8 +8,11 @@ providing simple GUI controls, and status monitors for live control and feedback
 Widget blocks tie into the topology though the signals and slots system,
 but also have a associated widget that can be displayed and manipulated within the `Pothos GUI`_.
 
+* For graphical plotting widgets, checkout the `plotters toolkit`_.
+
 .. _`Pothos data-flow framework`: https://github.com/pothosware/pothos/wiki
 .. _`Pothos GUI`: https://github.com/pothosware/pothos-gui/wiki
+.. _`plotters toolkit`: https://github.com/pothosware/pothos-plotters/wiki
 
 .. contents:: Widgets table of contents
 
