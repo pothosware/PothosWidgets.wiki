@@ -72,3 +72,13 @@ Chat box
 Instant message like interface for demonstrating messaging.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/chatbox.png
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Odometer
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Individual spin-based digit control over an integer number.
+An example use case is precise frequency entry in Hz.
+The odometer can also be used to display values.
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/odometer.png
