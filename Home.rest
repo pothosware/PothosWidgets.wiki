@@ -10,9 +10,9 @@ but also have a associated widget that can be displayed and manipulated within t
 
 * For graphical plotting widgets, checkout the `plotters toolkit`_.
 
-.. _`Pothos data-flow framework`: https://github.com/pothosware/pothos/wiki
-.. _`Pothos GUI`: https://github.com/pothosware/pothos-gui/wiki
-.. _`plotters toolkit`: https://github.com/pothosware/pothos-plotters/wiki
+.. _`Pothos data-flow framework`: https://github.com/pothosware/PothosCore/wiki
+.. _`Pothos GUI`: https://github.com/pothosware/PothosFlow/wiki
+.. _`plotters toolkit`: https://github.com/pothosware/PothosPlotters/wiki
 
 .. contents:: Widgets table of contents
 
@@ -23,7 +23,7 @@ Planar selection
 The planar select widget allows a user to select a point in a 2D space.
 An example use cause is visually adjusting a complex calibration value. 
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/planarselect.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosWidgets/images/planarselect.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Numeric entry
@@ -31,7 +31,7 @@ Numeric entry
 
 The numeric entry widget is a combined slider and text box widget.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/numericentry.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosWidgets/images/numericentry.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Linear slider
@@ -39,7 +39,7 @@ Linear slider
 
 The slider widget is a linear slider to control floating point values.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/slider.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosWidgets/images/slider.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Radio group
@@ -47,7 +47,7 @@ Radio group
 
 The widgets allow selection from set of options using radio buttons.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/radiogroup.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosWidgets/images/radiogroup.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Drop down
@@ -55,7 +55,7 @@ Drop down
 
 The widgets allow selection from set of options using a drop down (or combo box).
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/dropdown.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosWidgets/images/dropdown.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Text display
@@ -63,7 +63,7 @@ Text display
 
 Displays strings and numbers passed from a signal port.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/textdisplay.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosWidgets/images/textdisplay.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Chat box
@@ -71,7 +71,7 @@ Chat box
 
 Instant message like interface for demonstrating messaging.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/chatbox.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosWidgets/images/chatbox.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Odometer
@@ -81,4 +81,4 @@ Individual spin-based digit control over an integer number.
 An example use case is precise frequency entry in Hz.
 The odometer can also be used to display values.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-widgets/images/odometer.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosWidgets/images/odometer.png
